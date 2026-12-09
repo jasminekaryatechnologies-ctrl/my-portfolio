@@ -1,7 +1,10 @@
-<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Jasmine Portfolio</title>
-<meta name="claude:search" content="Personal portfolio website of Jasmine, an SEO, AEO and GEO focused digital marketing executive in Chennai. Shows skills, selected work such as site audits, FAQ schema, local SEO pages and content, experience, education and contact details. Looks like a clean one-page resume site with a search-result style header.">
-<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="Personal portfolio website of Jasmine, an SEO, AEO and GEO focused digital marketing executive. Shows skills, selected work such as site audits, FAQ schema, local SEO pages and content, experience, education and contact details.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
 <style>
 /* Layout: one-page portfolio. Header styled like a search result + AI answer panel, then expertise, AEO/GEO focus, work cards, experience, education, contact. */
@@ -11,6 +14,7 @@
   --display:'Bricolage Grotesque','Segoe UI',system-ui,sans-serif;
   --body:'IBM Plex Sans','Segoe UI',system-ui,sans-serif;
   --mono:'IBM Plex Mono',ui-monospace,Menlo,Consolas,monospace;
+  color-scheme:light;
 }
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
   --bg:#0c1220; --surface:#141c2f; --fg:#eaeef8; --muted:#9aa6c0; --line:#26314b;
@@ -19,7 +23,9 @@
   --bg:#0c1220; --surface:#141c2f; --fg:#eaeef8; --muted:#9aa6c0; --line:#26314b;
   --accent:#7d9bff; --accent2:#4fd0e0; --accent-ink:#0c1220; --accent-soft:#1d2a4d; --mark:#6b5a12; color-scheme:dark}
 *{box-sizing:border-box}
-body{background:var(--bg);color:var(--fg);font:400 16px/1.6 var(--body);padding-block:0}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--fg);font:400 16px/1.6 var(--body);padding-block:0}
+img{max-width:100%}
 a{color:var(--accent)}
 a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
 .wrap{max-width:1040px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
@@ -41,7 +47,7 @@ nav a{color:var(--muted);text-decoration:none;font-size:.92rem}
 nav a:hover{color:var(--fg)}
 
 /* hero */
-.hero{margin-top:calc(-1 * env(safe-area-inset-top,0px));padding-top:calc(env(safe-area-inset-top,0px) + 0px);position:relative;isolation:isolate;overflow:hidden}
+.hero{position:relative;isolation:isolate;overflow:hidden}
 .hero::before{content:"";position:absolute;inset:-20%;z-index:-1;background:radial-gradient(520px 320px at 18% 25%,color-mix(in srgb,var(--accent) 24%,transparent),transparent 70%),radial-gradient(480px 300px at 82% 35%,color-mix(in srgb,var(--accent2) 22%,transparent),transparent 70%)}
 .hero h1{background:linear-gradient(100deg,var(--fg) 0%,var(--accent) 60%,var(--accent2) 100%);-webkit-background-clip:text;background-clip:text;color:transparent;padding-bottom:.06em}
 .panel .big{background:linear-gradient(100deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
@@ -88,6 +94,20 @@ nav a:hover{color:var(--fg)}
 .tags{display:flex;gap:6px;flex-wrap:wrap;margin-top:auto;padding-top:6px}
 .tag{font:500 .72rem var(--mono);padding:4px 9px;border-radius:999px;background:var(--accent-soft);color:var(--accent)}
 .card ul{margin:0;padding-left:1.1rem;color:var(--muted);font-size:.9rem;display:flex;flex-direction:column;gap:4px}
+
+/* Preview all */
+.work .card.extra{display:none}
+.work.open .card.extra{display:flex}
+.preview-wrap{display:flex;justify-content:center;margin-top:28px}
+.preview-btn{position:relative;overflow:hidden;display:inline-flex;align-items:center;gap:10px;padding:13px 26px;border-radius:999px;border:0;cursor:pointer;font:600 .95rem var(--body);color:var(--accent-ink);background:linear-gradient(110deg,var(--accent),var(--accent2));box-shadow:0 10px 24px -12px var(--accent)}
+.preview-btn:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.pv-count{font:500 .75rem var(--mono);background:rgba(255,255,255,.25);padding:3px 8px;border-radius:999px}
+.pv-arrow{transition:transform .35s ease}
+.preview-btn[aria-expanded="true"] .pv-arrow{transform:rotate(180deg)}
+.preview-btn[aria-expanded="true"] .pv-count{display:none}
+@keyframes pvPop{from{opacity:0;transform:translateY(24px) scale(.96)}to{opacity:1;transform:none}}
+@keyframes pvShine{from{transform:translateX(-120%) skewX(-20deg)}to{transform:translateX(320%) skewX(-20deg)}}
+@keyframes pvPulse{0%,100%{box-shadow:0 10px 24px -12px var(--accent)}50%{box-shadow:0 14px 34px -8px var(--accent2)}}
 
 /* process */
 .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,170px),1fr));gap:0;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--surface)}
@@ -140,10 +160,19 @@ footer{padding-block:24px;color:var(--muted);font-size:.85rem}
   .serp{animation:fadeUp .8s .25s ease backwards}
   .bar span{display:inline-block;animation:type 2.4s steps(38,end) .6s backwards,caret .8s step-end 1.5s 6}
   @supports (animation-timeline:view()){
-    .tile,.card,.panel,.step,.row{animation:rise linear backwards;animation-timeline:view();animation-range:entry 0% entry 40%}
+    .tile,.card:not(.extra),.panel,.step,.row{animation:rise linear backwards;animation-timeline:view();animation-range:entry 0% entry 40%}
   }
+  /* Preview all animations */
+  .work.open .card.extra{animation:pvPop .6s cubic-bezier(.2,.8,.2,1) backwards;animation-delay:calc(var(--i,0) * 90ms)}
+  .preview-btn{animation:pvPulse 2.6s ease-in-out infinite;transition:transform .2s}
+  .preview-btn:hover{transform:translateY(-3px)}
+  .preview-btn::after{content:"";position:absolute;top:0;bottom:0;left:0;width:30%;background:rgba(255,255,255,.35);animation:pvShine 3s ease-in-out infinite}
+  .preview-btn:hover .pv-arrow{transform:translateY(3px)}
+  .preview-btn[aria-expanded="true"]:hover .pv-arrow{transform:rotate(180deg) translateY(3px)}
 }
 </style>
+</head>
+<body>
 
 <nav>
   <div class="wrap">
@@ -161,12 +190,12 @@ footer{padding-block:24px;color:var(--muted);font-size:.85rem}
 <header class="hero">
   <div class="wrap hero-grid">
     <div>
-      <span class="label">Digital Marketing Enthusiast · Chennai</span>
+      <span class="label">Digital Marketing Enthusiast</span>
       <h1>Jasmine</h1>
       <p class="lede">Connecting <b>creativity</b> with data driven strategies. SEO, AEO and GEO.</p>
       <div class="cta">
         <a class="btn primary" href="#work">See my work</a>
-        <a class="btn ghost" href="#contact">Get in touch</a>
+        <a class="btn ghost" href="#contact">Let's collaborate</a>
       </div>
     </div>
     <div class="serp" aria-label="Illustration of a search result">
@@ -245,7 +274,7 @@ footer{padding-block:24px;color:var(--muted);font-size:.85rem}
       <h2>Projects from the KARYA and KDAPT websites</h2>
       <p>Work done at Karya Technologies for its services site and its KDAPT product site.</p>
     </div>
-    <div class="work">
+    <div class="work" id="workGrid">
       <article class="card">
         <span class="label">Technical SEO</span>
         <h3>Website audit and health checks</h3>
@@ -265,7 +294,7 @@ footer{padding-block:24px;color:var(--muted);font-size:.85rem}
         <ul><li>Austin, Texas</li><li>Boston</li><li>Denver, Colorado</li><li>Philadelphia</li><li>California</li></ul>
         <div class="tags"><span class="tag">Local keywords</span><span class="tag">HTML</span></div>
       </article>
-      <article class="card">
+      <article class="card extra">
         <span class="label">Content</span>
         <h3>Blogs, articles and case studies</h3>
         <ul>
@@ -278,31 +307,38 @@ footer{padding-block:24px;color:var(--muted);font-size:.85rem}
         </ul>
         <div class="tags"><span class="tag">Dynamics 365</span><span class="tag">SharePoint</span><span class="tag">Power Platform</span></div>
       </article>
-      <article class="card">
+      <article class="card extra">
         <span class="label">Keywords and ads</span>
         <h3>Keyword research and positioning</h3>
         <p>New keyword research and positioning for Quality Assurance, Business Intelligence, Industry Solutions and Digital Transformation pages, plus negative keywords and broad-match cleanup for Google Ads.</p>
         <div class="tags"><span class="tag">SEMrush</span><span class="tag">Google Ads</span></div>
       </article>
-      <article class="card">
+      <article class="card extra">
         <span class="label">Product marketing</span>
         <h3>Marketplace and brand content</h3>
         <p>Azure Marketplace listings for KRMS, KTMS and an AI agent product, KDAPT brochure and website copy, LinkedIn posts and competitor analysis, and Canva case study banners.</p>
         <div class="tags"><span class="tag">Azure Marketplace</span><span class="tag">LinkedIn</span><span class="tag">Canva</span></div>
       </article>
-      <article class="card">
+      <article class="card extra">
         <span class="label">Design project</span>
         <h3>A Professional Website Banner Design</h3>
         <p>Designed and implemented a visually appealing, brand-consistent website banner that was responsive and optimized for various devices.</p>
         <div class="tags"><span class="tag">Canva</span><span class="tag">Responsive</span></div>
       </article>
-      <article class="card">
+      <article class="card extra">
         <span class="label">Social media optimization</span>
         <h3>Healthcare Profile Optimization and Content Planning</h3>
         <p>Optimized healthcare social media profiles with SEO-friendly names, bios, keywords and links, then planned a content calendar and posted the content to keep engagement consistent and searchable.</p>
         <ul><li>SEO-friendly profile optimization</li><li>Content planning and scheduling</li><li>Posting healthcare content</li></ul>
         <div class="tags"><span class="tag">Profile SEO</span><span class="tag">Content calendar</span><span class="tag">Healthcare</span></div>
       </article>
+    </div>
+    <div class="preview-wrap">
+      <button class="preview-btn" id="previewBtn" type="button" aria-expanded="false" aria-controls="workGrid">
+        <span class="pv-text">Preview all</span>
+        <span class="pv-count">+5</span>
+        <svg class="pv-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+      </button>
     </div>
   </div>
 </section>
@@ -410,6 +446,19 @@ footer{padding-block:24px;color:var(--muted);font-size:.85rem}
     try{navigator.clipboard.writeText(t).then(done,fallback)}catch(e){fallback()}
   });
 })();
-</script>
 
-</body></html>
+(function(){
+  var g=document.getElementById('workGrid'),b=document.getElementById('previewBtn');
+  if(!g||!b)return;
+  var t=b.querySelector('.pv-text'),extras=g.querySelectorAll('.card.extra');
+  extras.forEach(function(c,i){c.style.setProperty('--i',i)});
+  b.addEventListener('click',function(){
+    var open=g.classList.toggle('open');
+    b.setAttribute('aria-expanded',open);
+    t.textContent=open?'Show less':'Preview all';
+    if(open&&extras[0]){setTimeout(function(){extras[0].scrollIntoView({behavior:'smooth',block:'nearest'})},120)}
+  });
+})();
+</script>
+</body>
+</html>
