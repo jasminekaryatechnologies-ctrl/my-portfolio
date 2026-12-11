@@ -1,6 +1,10 @@
-<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Jasmine Portfolio</title>
-<meta name="claude:search" content="One-page portfolio of an SEO, AEO and GEO digital marketing executive. Scroll through expertise, projects, an FAQ schema timeline, two managed websites with technical SEO and sitemap highlights, social profile links, experience and contact details. Dark glass look with animated aurora background, also known as a personal resume website.">
+<meta name="claude:search" content="One-page portfolio of an SEO, AEO and GEO digital marketing executive. Scroll through expertise, projects, schema markup updates, two managed websites with technical SEO and sitemap highlights, social profile links, experience and contact details. Dark glass look with animated aurora background, also known as a personal resume website.">
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
 <style>
@@ -16,7 +20,7 @@
   color-scheme:dark;
 }
 *{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:calc(76px + env(safe-area-inset-top,0px))}
+html{scroll-behavior:smooth;scroll-padding-top:calc(76px + env(safe-area-inset-top,0px));-webkit-text-size-adjust:100%;text-size-adjust:100%}
 body{margin:0;background:var(--bg);color:var(--fg);font:400 16px/1.6 var(--body);overflow-x:hidden}
 body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:70;background:rgba(7,11,23,.92)}
 a{color:var(--accent2)}
@@ -26,6 +30,8 @@ h2{font-size:clamp(1.8rem,4.4vw,2.6rem);letter-spacing:-.015em}
 h3{font-size:1.15rem}
 p{margin:0}
 ul{margin:0}
+img{max-width:100%}
+[hidden]:not([hidden=until-found i]){display:none!important}
 .wrap{max-width:1080px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
 section{padding-block:64px}
 .label{font:500 .74rem/1 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--accent2)}
@@ -33,15 +39,20 @@ section{padding-block:64px}
 .head p{color:var(--muted)}
 
 /* aurora ground */
-.aurora{position:fixed;inset:0;z-index:-1;overflow:hidden;pointer-events:none;background:radial-gradient(1200px 700px at 50% -10%,#101a3a 0%,transparent 70%),var(--bg)}
-.orb{position:absolute;border-radius:50%;filter:blur(70px);opacity:.55;will-change:transform}
-.o1{width:520px;height:520px;left:-120px;top:4%;background:radial-gradient(circle at 30% 30%,#3d5afe,#1b2a8a 70%)}
-.o2{width:460px;height:460px;right:-100px;top:22%;background:radial-gradient(circle at 60% 40%,#14b8c8,#0b5566 70%)}
-.o3{width:420px;height:420px;left:30%;bottom:-120px;background:radial-gradient(circle at 50% 50%,#9a4dff,#3b1a78 70%)}
-.grain{position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);background-size:56px 56px;mask-image:radial-gradient(ellipse at 50% 20%,#000 20%,transparent 75%);-webkit-mask-image:radial-gradient(ellipse at 50% 20%,#000 20%,transparent 75%)}
+.aurora{position:fixed;inset:0;z-index:-1;overflow:hidden;pointer-events:none;background:
+  radial-gradient(1100px 650px at 12% -8%,rgba(61,90,254,.38),transparent 62%),
+  radial-gradient(900px 600px at 95% 8%,rgba(20,184,200,.28),transparent 60%),
+  radial-gradient(1000px 700px at 50% 108%,rgba(154,77,255,.32),transparent 62%),
+  linear-gradient(165deg,#0a1230 0%,#070b17 48%,#0b1027 100%)}
+.orb{position:absolute;border-radius:50%;opacity:.5;will-change:transform;transform:translateZ(0)}
+.o1{width:560px;height:560px;left:-140px;top:6%;background:radial-gradient(circle,rgba(61,90,254,.75),rgba(27,42,138,.35) 45%,transparent 72%)}
+.o2{width:500px;height:500px;right:-120px;top:26%;background:radial-gradient(circle,rgba(20,184,200,.7),rgba(11,85,102,.32) 45%,transparent 72%)}
+.o3{width:460px;height:460px;left:28%;bottom:-140px;background:radial-gradient(circle,rgba(154,77,255,.7),rgba(59,26,120,.32) 45%,transparent 72%)}
+.o4{width:380px;height:380px;right:22%;top:-120px;background:radial-gradient(circle,rgba(125,155,255,.45),transparent 70%)}
+.sheen{position:absolute;inset:0;background:linear-gradient(115deg,transparent 30%,rgba(255,255,255,.035) 45%,transparent 60%),radial-gradient(ellipse at 50% 0%,rgba(255,255,255,.05),transparent 55%)}
 
 /* glass */
-.glass{position:relative;background:linear-gradient(150deg,rgba(255,255,255,.11),rgba(255,255,255,.035));border:1px solid var(--line);border-radius:20px;-webkit-backdrop-filter:blur(18px) saturate(150%);backdrop-filter:blur(18px) saturate(150%);box-shadow:0 22px 44px -26px rgba(0,0,0,.8),inset 0 1px 0 rgba(255,255,255,.28);overflow:hidden;min-width:0;transition:transform .25s ease,border-color .25s ease,box-shadow .25s ease}
+.glass{position:relative;background:linear-gradient(150deg,rgba(255,255,255,.13),rgba(255,255,255,.05));border:1px solid var(--line);border-radius:20px;box-shadow:0 22px 44px -26px rgba(0,0,0,.8),inset 0 1px 0 rgba(255,255,255,.28);overflow:hidden;min-width:0;transition:transform .25s ease,border-color .25s ease,box-shadow .25s ease}
 .glass::before{content:"";position:absolute;inset:0;pointer-events:none;opacity:0;transition:opacity .3s;background:radial-gradient(340px circle at var(--mx,50%) var(--my,0%),rgba(125,155,255,.26),transparent 62%)}
 .glass::after{content:"";position:absolute;left:0;right:0;top:0;height:42%;pointer-events:none;background:linear-gradient(180deg,rgba(255,255,255,.07),transparent)}
 .glass:hover{border-color:rgba(125,155,255,.55);box-shadow:0 26px 50px -24px rgba(61,90,254,.55),inset 0 1px 0 rgba(255,255,255,.35)}
@@ -177,7 +188,7 @@ nav li a.on{color:#fff;background:linear-gradient(110deg,rgba(125,155,255,.35),r
 /* tools marquee */
 .marq{overflow:hidden;mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
 .track{display:flex;gap:10px;width:max-content}
-.chip{border:1px solid var(--line);background:rgba(255,255,255,.07);border-radius:999px;padding:9px 18px;font-size:.92rem;white-space:nowrap;-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+.chip{border:1px solid var(--line);background:rgba(255,255,255,.07);border-radius:999px;padding:9px 18px;font-size:.92rem;white-space:nowrap}
 
 /* contact */
 .contact-card{padding:40px 28px;background:linear-gradient(130deg,rgba(125,155,255,.35),rgba(79,208,224,.22) 55%,rgba(197,139,255,.28))}
@@ -188,9 +199,11 @@ nav li a.on{color:#fff;background:linear-gradient(110deg,rgba(125,155,255,.35),r
 footer{padding-block:28px 40px;color:var(--muted);font-size:.85rem}
 
 /* scroll to top */
-.totop{position:fixed;right:calc(16px + env(safe-area-inset-right,0px));bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:75;width:56px;height:56px;border-radius:50%;border:0;padding:3px;cursor:pointer;background:conic-gradient(var(--accent2) calc(var(--sp,0) * 360deg),rgba(255,255,255,.18) 0);opacity:0;transform:translateY(16px) scale(.8);pointer-events:none;transition:opacity .3s,transform .3s;box-shadow:0 14px 30px -10px rgba(0,0,0,.8)}
+.fabs{position:fixed;right:calc(14px + env(safe-area-inset-right,0px));bottom:calc(14px + env(safe-area-inset-bottom,0px));z-index:75;display:flex;flex-direction:column;align-items:center;gap:10px;pointer-events:none}.totop{width:52px;height:52px;border-radius:50%;border:0;padding:3px;cursor:pointer;background:conic-gradient(var(--accent2) calc(var(--sp,0) * 360deg),rgba(255,255,255,.18) 0);opacity:0;transform:translateY(16px) scale(.8);pointer-events:none;transition:opacity .3s,transform .3s;box-shadow:0 14px 30px -10px rgba(0,0,0,.8);-webkit-tap-highlight-color:transparent}
+.tobottom{width:48px;height:48px;padding:0;border-radius:50%;border:1px solid var(--line);cursor:pointer;display:grid;place-items:center;color:#fff;background:rgba(10,16,34,.92);box-shadow:0 14px 30px -10px rgba(0,0,0,.8);opacity:0;transform:translateY(16px) scale(.8);pointer-events:none;transition:opacity .3s,transform .3s,background .2s;-webkit-tap-highlight-color:transparent}
+.tobottom.show{opacity:1;transform:none;pointer-events:auto}.tobottom:hover{background:rgba(30,44,90,.95)}.tobottom:hover svg{transform:translateY(3px)}.tobottom svg{transition:transform .25s}
 .totop.show{opacity:1;transform:none;pointer-events:auto}
-.totop span{width:100%;height:100%;border-radius:50%;display:grid;place-items:center;color:#fff;background:rgba(10,16,34,.92);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+.totop span{width:100%;height:100%;border-radius:50%;display:grid;place-items:center;color:#fff;background:rgba(10,16,34,.96)}
 .totop:hover span{background:rgba(30,44,90,.95)}
 .totop svg{transition:transform .25s}
 .totop:hover svg{transform:translateY(-3px)}
@@ -211,7 +224,7 @@ footer{padding-block:28px 40px;color:var(--muted);font-size:.85rem}
 @keyframes shine{from{left:-40%}to{left:140%}}
 @keyframes caret{0%,100%{border-right-color:transparent}50%{border-right-color:var(--accent2)}}
 @keyframes fadeUp{from{opacity:0;transform:translateY(20px)}}
-@keyframes rise{from{opacity:.2;transform:translateY(32px) scale(.97)}to{opacity:1;transform:none}}
+@keyframes rise{from{opacity:0;transform:translateY(34px) scale(.97)}to{opacity:1;transform:none}}
 @keyframes slide{from{transform:translateX(0)}to{transform:translateX(-50%)}}
 @keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.35;transform:scale(1.5)}}
 @keyframes pop{from{opacity:0;transform:translateY(24px) scale(.96)}to{opacity:1;transform:none}}
@@ -234,9 +247,6 @@ footer{padding-block:28px 40px;color:var(--muted);font-size:.85rem}
   .badge.wip::before{animation:pulse 1.4s ease-in-out infinite}
   .work.open .extra{animation:pop .6s cubic-bezier(.2,.8,.2,1) backwards;animation-delay:calc(var(--i,0) * 90ms)}
   .detail,.panelx:not([hidden]) ul{animation:swap .35s ease}
-  @supports (animation-timeline:view()){
-    .rv{animation:rise linear backwards;animation-timeline:view();animation-range:entry 0% entry 40%}
-  }
 }
 @media (prefers-reduced-motion:reduce){
   .marq{mask-image:none;-webkit-mask-image:none}
@@ -244,9 +254,205 @@ footer{padding-block:28px 40px;color:var(--muted);font-size:.85rem}
   .track .dup{display:none}
   html{scroll-behavior:auto}
 }
-</style>
 
-<div class="aurora" aria-hidden="true"><div class="orb o1"></div><div class="orb o2"></div><div class="orb o3"></div><div class="grain"></div></div>
+/* ---- motion layer: reveal, stats, floating chips, cursor glow ---- */
+.js .rv:not(.in){opacity:0}
+.head h2::after{content:"";display:block;height:3px;width:0;margin-top:12px;border-radius:3px;background:linear-gradient(90deg,var(--accent),var(--accent2),var(--accent3));transition:width .9s .25s cubic-bezier(.2,.7,.2,1)}
+.head.in h2::after,html:not(.js) .head h2::after{width:72px}
+.head .label{display:inline-flex;align-items:center;gap:10px}
+.head .label::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--accent2)}
+.floaty{position:relative}
+.fchip{position:absolute;z-index:2;font:500 .74rem var(--mono);padding:7px 13px;border-radius:999px;background:rgba(10,16,34,.88);border:1px solid rgba(125,155,255,.4);color:#c9d6ff;white-space:nowrap;box-shadow:0 12px 26px -12px rgba(0,0,0,.8)}
+.fc1{top:-16px;right:18px}.fc2{top:-16px;left:22px}.fc3{bottom:-16px;right:30px}
+.rank{display:inline-grid;place-items:center;min-width:30px;height:20px;padding:0 8px;margin-right:8px;border-radius:999px;font:700 .72rem var(--mono);color:#06101f;background:linear-gradient(110deg,var(--accent),var(--accent2));vertical-align:middle}
+.url{display:flex;align-items:center;flex-wrap:wrap}
+.cursor{position:fixed;left:0;top:0;width:520px;height:520px;margin:-260px 0 0 -260px;border-radius:50%;z-index:-1;pointer-events:none;opacity:0;transition:opacity .5s;background:radial-gradient(circle,rgba(125,155,255,.17),transparent 65%);will-change:transform}
+.tag{transition:transform .2s,background .2s}.tag:hover{transform:translateY(-2px) scale(1.06);background:rgba(125,155,255,.3)}
+.soc .ic{transition:transform .3s cubic-bezier(.3,1.6,.5,1)}.soc:hover .ic{transform:rotate(-8deg) scale(1.1)}
+.pstep .n{font:700 1.7rem/1 var(--display);background:linear-gradient(100deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
+@media (pointer:coarse){.cursor{display:none}}
+@media (max-width:860px){.fchip{display:none}}
+@keyframes float{50%{transform:translateY(-10px)}}
+@keyframes bob{50%{transform:translateY(-7px)}}
+@keyframes bump{50%{transform:scale(1.4)}}
+@media (prefers-reduced-motion:no-preference){
+  .rv.in{animation:rise .8s cubic-bezier(.2,.7,.2,1) backwards;animation-delay:var(--d,0ms)}
+  .floaty{animation:float 7s ease-in-out infinite}
+  .fchip{animation:bob 4.2s ease-in-out infinite}
+  .fc2{animation-delay:-1.2s}.fc3{animation-delay:-2.4s}
+  .head.in .label::before{animation:pulse 1.8s ease-in-out infinite}
+  .rank.top{animation:bump .5s ease}
+}
+@media (prefers-reduced-motion:reduce){
+  .js .rv:not(.in){opacity:1}
+  .head h2::after{width:72px;transition:none}
+  .cursor{display:none}
+}
+
+/* three focus panels: SEO, AEO, GEO */
+.two.three{grid-template-columns:repeat(3,minmax(0,1fr))}
+@media (max-width:980px){.two.three{grid-template-columns:1fr}}
+
+/* frosted glass: blur the aurora behind cards (desktop); touch devices keep a lighter, faster fill */
+@media (pointer:fine){.glass{-webkit-backdrop-filter:blur(14px) saturate(140%);backdrop-filter:blur(14px) saturate(140%)}}
+
+/* ---- touch / iPhone refinements ---- */
+/* Bigger tap targets (Apple recommends at least 44px) and easier-to-read small text on touch screens */
+@media (pointer:coarse){
+  nav li a{padding:12px 16px;min-height:44px;display:flex;align-items:center}
+  .seg button{padding:11px 16px;min-height:44px}
+  .step{min-height:56px}
+  .visit{min-height:44px;padding-top:0}
+  .domain{padding:10px 12px}
+  .btn{min-height:44px}
+  .tag{padding:6px 12px;font-size:.78rem}
+  .label,.cap,.url,.soc .h,.step .d,.pv-count{font-size:.8rem}
+  .rank{font-size:.78rem}
+  /* lighter on older iPhones: stop the big animated blurred orbs */
+  .orb{animation:none!important}
+}
+/* No sticky hover states on devices without hover (phones and tablets) */
+@media (hover:none){
+  .glass:hover{border-color:var(--line);box-shadow:0 22px 44px -26px rgba(0,0,0,.8),inset 0 1px 0 rgba(255,255,255,.28)}
+  .glass:hover::before{opacity:0}
+  .step:hover{transform:none;border-color:var(--line)}
+  .step[aria-selected="true"]:hover{border-color:var(--accent)}
+  .tag:hover{transform:none;background:rgba(125,155,255,.16)}
+  .btn:hover{background:rgba(255,255,255,.06)}
+  .btn.primary:hover{background:linear-gradient(110deg,var(--accent),var(--accent2));transform:none}
+  nav li a:hover{color:var(--muted);background:transparent}
+  nav li a.on:hover{color:#fff;background:linear-gradient(110deg,rgba(125,155,255,.35),rgba(79,208,224,.28))}
+  .soc:hover .ic{transform:none}
+  .soc:hover .go span{transform:none}
+  .tobottom:hover{background:rgba(10,16,34,.92)}
+  .totop:hover span{background:rgba(10,16,34,.96)}
+}
+
+/* ---- gradient + interactive layer ---- */
+@property --p{syntax:'<number>';inherits:false;initial-value:0}
+@keyframes gshift{0%{background-position:0 50%}50%{background-position:100% 50%}100%{background-position:0 50%}}
+@keyframes ping{0%{box-shadow:0 0 0 0 rgba(76,214,161,.55)}100%{box-shadow:0 0 0 10px rgba(76,214,161,0)}}
+@keyframes dots{0%,80%,100%{opacity:.25;transform:translateY(0)}40%{opacity:1;transform:translateY(-3px)}}
+@keyframes sheetIn{from{opacity:0;transform:translateY(14px) scale(.98)}to{opacity:1;transform:none}}
+
+.glass:not(.contact-card){background:linear-gradient(150deg,rgba(125,155,255,.17),rgba(255,255,255,.05) 45%,rgba(197,139,255,.10))}
+.head h2{background:linear-gradient(100deg,#fff 0%,var(--accent) 55%,var(--accent2) 100%);-webkit-background-clip:text;background-clip:text;color:transparent;width:fit-content;max-width:100%;padding-bottom:.06em}
+.btn.primary,.btn.primary:hover{background:linear-gradient(110deg,var(--accent),var(--accent2),var(--accent3),var(--accent2));background-size:260% 100%}
+.btn.primary:hover{filter:brightness(1.1)}
+@media (prefers-reduced-motion:no-preference){.btn.primary{animation:gshift 7s ease-in-out infinite}}
+@media (hover:none){.btn.primary:hover{filter:none}}
+
+.avail{display:flex;width:fit-content;align-items:center;gap:8px;margin-bottom:14px;padding:6px 14px;border-radius:999px;font:500 .82rem var(--body);color:#d9fff0;background:rgba(76,214,161,.12);border:1px solid rgba(76,214,161,.35)}
+.avail i{width:8px;height:8px;border-radius:50%;background:var(--ok)}
+@media (prefers-reduced-motion:no-preference){.avail i{animation:ping 1.8s ease-out infinite}}
+
+/* free SEO checker */
+.checker{display:grid;grid-template-columns:1.2fr .8fr}
+.ck-list{padding:22px;display:flex;flex-direction:column;gap:8px}
+.ck{position:relative;display:flex;gap:12px;align-items:flex-start;padding:12px 14px;border-radius:12px;border:1px solid var(--line);background:rgba(255,255,255,.04);cursor:pointer;min-height:48px;transition:border-color .2s,background .2s}
+.ck input{position:absolute;opacity:0;width:1px;height:1px}
+.ck .box{flex:none;width:22px;height:22px;margin-top:2px;border-radius:7px;border:1.5px solid rgba(255,255,255,.4);display:grid;place-items:center;color:transparent;font-size:.8rem;font-weight:700}
+.ck input:checked+.box{background:linear-gradient(110deg,var(--accent),var(--accent2));border-color:transparent;color:#06101f}
+.ck:has(input:checked){border-color:rgba(125,155,255,.55);background:rgba(125,155,255,.12)}
+.ck input:focus-visible+.box{outline:3px solid var(--accent2);outline-offset:2px}
+.ck .tx{font-size:.95rem;line-height:1.4}
+.ck .tx b{display:block;font-weight:600}
+.ck .tx small{color:var(--muted);font-size:.86rem}
+.ck-result{padding:26px;border-left:1px solid var(--line);display:flex;flex-direction:column;align-items:flex-start;gap:12px;background:rgba(0,0,0,.18)}
+.ring{--p:0;width:124px;height:124px;border-radius:50%;display:grid;place-items:center;background:conic-gradient(var(--accent) 0,var(--accent2) calc(var(--p) * .5%),var(--accent3) calc(var(--p) * 1%),rgba(255,255,255,.12) calc(var(--p) * 1%));transition:--p .7s ease}
+.ring span{width:96px;height:96px;border-radius:50%;background:#0b1126;display:grid;place-items:center;align-content:center;font:700 2rem/1 var(--display)}
+.ring small{display:block;font:400 .72rem var(--mono);color:var(--muted);margin-top:2px}
+.ck-result h3{font-size:1.25rem}
+.ck-result p{color:var(--muted);font-size:.93rem}
+.tips{padding-left:1.1rem;color:var(--muted);font-size:.9rem;display:flex;flex-direction:column;gap:6px;margin:0}
+
+/* hire me: service picker + brief builder */
+.svcs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:14px}
+.svc{position:relative;text-align:left;font:inherit;color:var(--fg);cursor:pointer;padding:18px 48px 18px 18px;border-radius:16px;border:1px solid var(--line);background:rgba(255,255,255,.05);display:flex;flex-direction:column;gap:6px;min-height:44px;transition:transform .2s,border-color .2s,background .2s}
+.svc h3{font-size:1.02rem}
+.svc p{color:var(--muted);font-size:.9rem}
+.svc .tick{position:absolute;top:14px;right:14px;width:24px;height:24px;border-radius:50%;border:1.5px solid rgba(255,255,255,.35);display:grid;place-items:center;color:transparent;font-size:.8rem;font-weight:700}
+.svc[aria-pressed="true"]{border-color:var(--accent);background:linear-gradient(150deg,rgba(125,155,255,.30),rgba(79,208,224,.14) 60%,rgba(197,139,255,.14))}
+.svc[aria-pressed="true"] .tick{background:linear-gradient(110deg,var(--accent),var(--accent2));border-color:transparent;color:#06101f}
+@media (hover:hover){.svc:hover{transform:translateY(-3px);border-color:rgba(125,155,255,.6)}}
+.brief{display:grid;grid-template-columns:1.1fr .9fr;gap:20px;margin-top:20px}
+.brief .col{padding:22px;display:flex;flex-direction:column;gap:14px}
+.fld{display:flex;flex-direction:column;gap:6px;border:0;padding:0;margin:0;min-width:0}
+.fld label,.fld legend{font:500 .78rem var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted);padding:0}
+.fld input[type=text],.fld input[type=email],.fld select,.fld textarea{font:400 16px var(--body);color:var(--fg);background:rgba(0,0,0,.28);border:1px solid var(--line);border-radius:12px;padding:12px 14px;width:100%;min-height:46px}
+.fld textarea{min-height:110px;resize:vertical}
+.fld input:focus,.fld select:focus,.fld textarea:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 3px rgba(125,155,255,.25)}
+.two-f{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.opts{display:flex;gap:8px;flex-wrap:wrap}
+.opt{position:relative}
+.opt input{position:absolute;opacity:0;width:1px;height:1px}
+.opt span{display:inline-flex;align-items:center;min-height:44px;padding:10px 16px;border-radius:999px;border:1px solid var(--line);cursor:pointer;font-size:.92rem;background:rgba(255,255,255,.05)}
+.opt input:checked+span{color:#06101f;font-weight:600;border-color:transparent;background:linear-gradient(110deg,var(--accent),var(--accent2))}
+.opt input:focus-visible+span{outline:3px solid var(--accent2);outline-offset:2px}
+.sum{white-space:pre-wrap;font:400 .85rem/1.6 var(--mono);color:var(--muted);background:rgba(0,0,0,.28);border:1px solid var(--line);border-radius:12px;padding:14px;overflow-wrap:anywhere;flex:1;min-height:180px}
+.acts2{display:flex;gap:10px;flex-wrap:wrap}
+.err{color:#ff9aa8;font-size:.9rem;min-height:1.3em}
+.hint{color:var(--muted);font-size:.85rem}
+
+/* chat assistant */
+.chat-launch{position:fixed;right:calc(14px + env(safe-area-inset-right,0px));bottom:calc(14px + env(safe-area-inset-bottom,0px));z-index:90;width:58px;height:58px;border-radius:50%;border:0;cursor:pointer;display:grid;place-items:center;color:#06101f;background:linear-gradient(135deg,var(--accent),var(--accent2),var(--accent3),var(--accent));background-size:300% 300%;box-shadow:0 16px 34px -10px rgba(61,90,254,.8),inset 0 1px 0 rgba(255,255,255,.6);-webkit-tap-highlight-color:transparent}
+@media (prefers-reduced-motion:no-preference){.chat-launch{animation:gshift 6s ease-in-out infinite}}
+.chat-tip{position:fixed;right:calc(84px + env(safe-area-inset-right,0px));bottom:calc(26px + env(safe-area-inset-bottom,0px));z-index:90;max-width:200px;padding:9px 14px;border-radius:14px;border-bottom-right-radius:4px;font-size:.88rem;color:var(--fg);background:rgba(10,16,34,.94);border:1px solid rgba(125,155,255,.4);box-shadow:0 14px 30px -12px rgba(0,0,0,.8)}
+.chat{position:fixed;right:calc(14px + env(safe-area-inset-right,0px));bottom:calc(84px + env(safe-area-inset-bottom,0px));z-index:95;width:min(390px,calc(100vw - 28px));height:min(560px,calc(100vh - 130px));display:flex;flex-direction:column;border-radius:20px;background:rgba(9,14,32,.96);-webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px);border:1px solid rgba(125,155,255,.4);box-shadow:0 30px 70px -20px rgba(0,0,0,.9),0 0 0 1px rgba(255,255,255,.04);overflow:hidden}
+@supports (height:100dvh){.chat{height:min(560px,calc(100dvh - 130px))}}
+@media (prefers-reduced-motion:no-preference){.chat:not([hidden]){animation:sheetIn .3s cubic-bezier(.2,.8,.2,1)}}
+.chat-head{display:flex;align-items:center;gap:12px;padding:14px 16px;border-bottom:1px solid var(--line);background:linear-gradient(110deg,rgba(125,155,255,.28),rgba(79,208,224,.14) 60%,rgba(197,139,255,.18))}
+.chat-av{flex:none;width:38px;height:38px;border-radius:12px;display:grid;place-items:center;font:700 1.1rem var(--display);color:#06101f;background:linear-gradient(135deg,var(--accent),var(--accent2))}
+.chat-head b{display:block;font:600 1rem var(--display)}
+.chat-head small{color:var(--muted);font-size:.78rem}
+.chat-x{margin-left:auto;width:44px;height:44px;border-radius:12px;border:0;background:transparent;color:var(--fg);font-size:1.4rem;cursor:pointer}
+.chat-log{flex:1;overflow-y:auto;padding:14px;display:flex;flex-direction:column;gap:10px;overscroll-behavior:contain}
+.msg{max-width:88%;padding:10px 14px;border-radius:16px;font-size:.93rem;line-height:1.5;overflow-wrap:anywhere}
+.msg.bot{align-self:flex-start;background:rgba(255,255,255,.09);border:1px solid var(--line);border-bottom-left-radius:6px}
+.msg.me{align-self:flex-end;color:#06101f;font-weight:500;background:linear-gradient(110deg,var(--accent),var(--accent2));border-bottom-right-radius:6px}
+.msg.typing{display:flex;gap:5px;padding:14px}
+.msg.typing i{width:7px;height:7px;border-radius:50%;background:var(--muted)}
+@media (prefers-reduced-motion:no-preference){.msg.typing i{animation:dots 1s infinite}.msg.typing i:nth-child(2){animation-delay:.15s}.msg.typing i:nth-child(3){animation-delay:.3s}}
+.acts{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.acts button,.chat-chips button{font:500 .84rem var(--body);color:#dbe5ff;background:rgba(125,155,255,.16);border:1px solid rgba(125,155,255,.4);border-radius:999px;padding:8px 14px;min-height:38px;cursor:pointer;white-space:nowrap}
+.chat-chips{display:flex;gap:6px;overflow-x:auto;padding:8px 12px;scrollbar-width:none;flex:none;border-top:1px solid var(--line)}
+.chat-chips::-webkit-scrollbar{display:none}
+.chat-form{display:flex;gap:8px;padding:10px 12px;border-top:1px solid var(--line)}
+.chat-form input{flex:1;min-width:0;font:400 16px var(--body);color:var(--fg);background:rgba(0,0,0,.3);border:1px solid var(--line);border-radius:999px;padding:11px 16px;min-height:46px}
+.chat-form input:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 3px rgba(125,155,255,.25)}
+.chat-form button{flex:none;width:46px;height:46px;border-radius:50%;border:0;cursor:pointer;color:#06101f;font-size:1.1rem;font-weight:700;background:linear-gradient(110deg,var(--accent),var(--accent2))}
+.chat-foot{padding:0 12px 10px;text-align:center}
+.chat-foot button{background:none;border:0;color:var(--muted);font:400 .8rem var(--body);text-decoration:underline;cursor:pointer;min-height:36px}
+.fabs{bottom:calc(86px + env(safe-area-inset-bottom,0px))}
+
+@media (max-width:860px){
+  .brief,.checker{grid-template-columns:1fr}
+  .ck-result{border-left:0;border-top:1px solid var(--line)}
+}
+@media (max-width:520px){
+  .two-f{grid-template-columns:1fr}
+  .chat{right:8px;left:8px;width:auto;bottom:calc(80px + env(safe-area-inset-bottom,0px))}
+  .chat-tip{display:none}
+}
+
+/* simple enquiry form */
+.lead{max-width:760px;padding:24px;display:flex;flex-direction:column;gap:16px}
+.fld input[type=tel]{font:400 16px var(--body);color:var(--fg);background:rgba(0,0,0,.28);border:1px solid var(--line);border-radius:12px;padding:12px 14px;width:100%;min-height:46px}
+.fld input[type=tel]:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 3px rgba(125,155,255,.25)}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.status{min-height:1.4em;font-size:.95rem}
+.status.ok{color:var(--ok)}
+.status.bad{color:#ff9aa8}
+
+.acts2{align-items:center}
+.callnum{font:500 .95rem var(--mono);color:var(--accent2);overflow-wrap:anywhere}
+</style>
+<script>document.documentElement.className+=' js'</script>
+</head>
+<body>
+
+<div class="aurora" aria-hidden="true"><div class="orb o1"></div><div class="orb o2"></div><div class="orb o3"></div><div class="orb o4"></div><div class="sheen"></div></div>
+<div class="cursor" aria-hidden="true"></div>
 <div class="scrollbar" id="sbar" aria-hidden="true"></div>
 
 <nav>
@@ -254,11 +460,13 @@ footer{padding-block:28px 40px;color:var(--muted);font-size:.85rem}
     <span class="brand">Jasmine<i>.</i></span>
     <ul id="navlinks">
       <li><a href="#expertise">Expertise</a></li>
-      <li><a href="#aeo-geo">AEO and GEO</a></li>
+      <li><a href="#aeo-geo">SEO, AEO and GEO</a></li>
       <li><a href="#work">Projects</a></li>
       <li><a href="#websites">Websites</a></li>
       <li><a href="#social">Social</a></li>
+      <li><a href="#checker">Free SEO check</a></li>
       <li><a href="#experience">Experience</a></li>
+      <li><a href="#hire">Hire me</a></li>
       <li><a href="#contact">Contact</a></li>
     </ul>
   </div>
@@ -267,32 +475,38 @@ footer{padding-block:28px 40px;color:var(--muted);font-size:.85rem}
 <header class="hero" id="top">
   <div class="wrap hero-grid">
     <div>
-      <span class="label">Digital Marketing Enthusiast</span>
+      <span class="avail"><i></i>Open for freelance projects</span>
+      <span class="label">Digital Strategist · SEO &amp; GEO</span>
       <h1 class="gtext">Jasmine</h1>
-      <p class="lede">Connecting <b>creativity</b> with data driven strategies. <span class="rot" id="rot">SEO</span></p>
+      <p class="lede">Connecting <b>creativity</b> with data driven strategies. <span class="rot" id="rot">International SEO</span></p>
       <div class="cta">
         <a class="btn primary" href="#work" data-mag>See my work</a>
         <a class="btn" href="#websites" data-mag>Websites I manage</a>
+        <a class="btn" href="#hire" data-mag>Hire me</a>
       </div>
     </div>
+    <div class="floaty">
+    <span class="fchip fc1">FAQ schema</span><span class="fchip fc2">Featured snippet</span><span class="fchip fc3">International SEO</span>
     <div class="serp glass" data-tilt aria-label="Illustration of a search result">
       <div class="bar">
         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
-        <span>Jasmine, SEO and digital marketing, Chennai</span>
+        <span id="q">Jasmine, SEO and digital marketing, Chennai</span>
       </div>
       <div class="answer">
         <span class="label">Answer</span>
-        <p>Jasmine is an SEO and digital marketing executive at Karya Technologies, Chennai. She works on technical SEO, on-page and off-page SEO, AEO, keyword research and content.</p>
+        <p>Jasmine is a Digital Strategist (SEO &amp; GEO) at Karya Technologies, Chennai. She works on technical SEO, on-page and off-page SEO, AEO, keyword research and content.</p>
       </div>
       <div>
-        <div class="url">portfolio › jasmine</div>
+        <div class="url"><span class="rank" id="rank">#1</span>portfolio › jasmine</div>
         <div class="rt">Jasmine | SEO, AEO and GEO Portfolio</div>
-        <div class="rd">Site audits, FAQ schema, local SEO pages and B2B content.</div>
+        <div class="rd">Site audits, FAQ schema, international SEO and B2B content.</div>
       </div>
       <span class="cap">Illustration of how I optimize pages to be found.</span>
     </div>
+    </div>
   </div>
 </header>
+
 
 <section id="expertise">
   <div class="wrap">
@@ -316,10 +530,20 @@ footer{padding-block:28px 40px;color:var(--muted);font-size:.85rem}
   <div class="wrap">
     <div class="head rv">
       <span class="label">Focus area</span>
-      <h2>AEO and GEO, in practice</h2>
-      <p>People now get answers from featured snippets, voice assistants and AI chat tools. I structure pages so they are the source of those answers.</p>
+      <h2>SEO, AEO and GEO, in practice</h2>
+      <p>People find answers through search results, featured snippets, voice assistants and AI chat tools. I build pages that rank first, then structure them so they are the source of those answers.</p>
     </div>
-    <div class="two">
+    <div class="two three">
+      <div class="panel glass pad rv" data-tilt>
+        <span class="big gtext">SEO</span>
+        <h3>Search Engine Optimization</h3>
+        <ul>
+          <li>Audit site health, page speed, URLs and indexing</li>
+          <li>Research keywords and place them in titles, headings and meta data</li>
+          <li>Submit sitemaps and track pages in Search Console</li>
+          <li>Build on-page and off-page signals, from internal links to backlinks</li>
+        </ul>
+      </div>
       <div class="panel glass pad rv" data-tilt>
         <span class="big gtext">AEO</span>
         <h3>Answer Engine Optimization</h3>
@@ -353,20 +577,20 @@ footer{padding-block:28px 40px;color:var(--muted);font-size:.85rem}
     </div>
 
     <div class="feature glass rv">
-      <span class="label">AEO project</span>
-      <h3>FAQ Schema and AEO Rollout</h3>
-      <p>From analysis to the live server: the questions, the schema markup and the update, step by step. Select a step to see what I did.</p>
-      <div class="steps" role="tablist" aria-label="FAQ schema rollout steps">
-        <button class="step" role="tab" id="st0" aria-selected="true" aria-controls="sd" data-i="0"><span class="d">16 Sep 2026</span><span class="t">AEO procedures analysis</span><span class="badge wip">In progress</span></button>
-        <button class="step" role="tab" id="st1" aria-selected="false" aria-controls="sd" data-i="1"><span class="d">22 Sep 2026</span><span class="t">FAQ section questions</span><span class="badge">Completed</span></button>
-        <button class="step" role="tab" id="st2" aria-selected="false" aria-controls="sd" data-i="2"><span class="d">24 Sep 2026</span><span class="t">FAQ schema questions insertion</span><span class="badge">Completed</span></button>
-        <button class="step" role="tab" id="st3" aria-selected="false" aria-controls="sd" data-i="3"><span class="d">25 Sep 2026</span><span class="t">FAQ schema server update</span><span class="badge">Completed</span></button>
+      <span class="label">Structured data</span>
+      <h3>General Schema Updates</h3>
+      <p>Schema markup added to the KDAPT website so search engines and AI tools can clearly understand the brand, the product, the people and the answers on each page. Select a schema type to see what it covers.</p>
+      <div class="steps" role="tablist" aria-label="Schema types implemented">
+        <button class="step" role="tab" id="st0" aria-selected="true" aria-controls="sd" data-i="0"><span class="d">Schema type</span><span class="t">Organization</span></button>
+        <button class="step" role="tab" id="st1" aria-selected="false" aria-controls="sd" data-i="1"><span class="d">Schema type</span><span class="t">Product</span></button>
+        <button class="step" role="tab" id="st2" aria-selected="false" aria-controls="sd" data-i="2"><span class="d">Schema type</span><span class="t">Person</span></button>
+        <button class="step" role="tab" id="st3" aria-selected="false" aria-controls="sd" data-i="3"><span class="d">Schema type</span><span class="t">FAQ</span></button>
       </div>
       <div class="detail" id="sd" role="tabpanel" aria-live="polite">
-        <h4 id="sdt">AEO procedures analysis</h4>
-        <p id="sdp">Studying the answer engine optimization steps to apply across the site's pages, so each page opens with a direct answer and carries structured data.</p>
+        <h4 id="sdt">Organization schema</h4>
+        <p id="sdp">Describes the company with its name, logo, website and official social profile links, so search engines connect the brand to one clear entity.</p>
       </div>
-      <div class="tags" style="margin-top:14px"><span class="tag">FAQ schema</span><span class="tag">Featured snippets</span><span class="tag">People Also Ask</span><span class="tag">Direct answers</span></div>
+      <div class="tags" style="margin-top:14px"><span class="cap" style="align-self:center">Checked with</span><span class="tag">Google Rich Results Test</span><span class="tag">Schema Markup Validator</span><span class="tag">Search Console</span></div>
     </div>
 
     <div class="work" id="workGrid">
@@ -468,6 +692,7 @@ footer{padding-block:28px 40px;color:var(--muted);font-size:.85rem}
             <li>City-specific Managed IT Services and Power Platform pages</li>
             <li>FAQ content with FAQ schema on service pages</li>
             <li>Blogs, articles and case studies written for the service pages</li>
+            <li>Chatbot fix on the website</li>
           </ul></div>
           <a class="visit" href="https://karyatech.com" target="_blank" rel="noopener">Open karyatech.com <span aria-hidden="true">↗</span></a>
         </div>
@@ -499,13 +724,13 @@ footer{padding-block:28px 40px;color:var(--muted);font-size:.85rem}
             <li>Brochure section content and logo</li>
             <li>Website copy for product pages</li>
             <li>Content for the Publications area, such as case studies</li>
+            <li>Header and footer section updates</li>
           </ul></div>
           <a class="visit" href="https://kdapt.com" target="_blank" rel="noopener">Open kdapt.com <span aria-hidden="true">↗</span></a>
         </div>
       </article>
 
     </div>
-    <p class="note">Day-to-day upkeep across both sites also covered a chatbot fix and webinar calendar updates.</p>
   </div>
 </section>
 
@@ -558,6 +783,26 @@ footer{padding-block:28px 40px;color:var(--muted);font-size:.85rem}
   </div>
 </section>
 
+<section id="checker">
+  <div class="wrap">
+    <div class="head rv">
+      <span class="label">Free tool</span>
+      <h2>Quick SEO health check</h2>
+      <p>Tick what your website already has. You get a score and the first things to fix. Everything stays in your browser.</p>
+    </div>
+    <div class="checker glass rv">
+      <div class="ck-list" id="ckList"></div>
+      <div class="ck-result">
+        <div class="ring" id="ring"><span><b id="ringN" style="font-weight:700">0</b><small>out of 100</small></span></div>
+        <h3 id="ckTitle">Tick what applies</h3>
+        <p id="ckMsg">Your score and first fixes appear here.</p>
+        <ul class="tips" id="ckTips"></ul>
+        <button class="btn primary" id="ckCta" type="button">Get a free review</button>
+      </div>
+    </div>
+  </div>
+</section>
+
 <section id="experience">
   <div class="wrap">
     <div class="head rv">
@@ -568,7 +813,7 @@ footer{padding-block:28px 40px;color:var(--muted);font-size:.85rem}
       <div class="row glass rv">
         <div class="when">Karya Technologies<br>Guindy, Chennai</div>
         <div>
-          <div class="who">SEO and Digital Marketing Executive</div>
+          <div class="who">Digital Strategist (SEO &amp; GEO)</div>
           <ul>
             <li>Managed Karya services website and KDAPT product website.</li>
             <li>Performed AEO, technical SEO, website analysis, on-page and off-page SEO activities.</li>
@@ -579,7 +824,7 @@ footer{padding-block:28px 40px;color:var(--muted);font-size:.85rem}
       <div class="row glass rv">
         <div class="when">ACTE Technologies<br>Velachery, Chennai</div>
         <div>
-          <div class="who">SEO Intern</div>
+          <div class="who">SEO Executive</div>
           <ul>
             <li>Managed clients, sourced and conducted keyword research and website audits using SEMrush.</li>
             <li>Created blogs and updated website content in CMS.</li>
@@ -621,6 +866,51 @@ footer{padding-block:28px 40px;color:var(--muted);font-size:.85rem}
   </div>
 </section>
 
+<section id="hire">
+  <div class="wrap">
+    <div class="head rv">
+      <span class="label">Freelance</span>
+      <h2>Work with me</h2>
+      <p>Tell me about your website and what you need. I reply by email.</p>
+    </div>
+    <form class="lead glass rv" id="leadForm" novalidate>
+      <div class="two-f">
+        <div class="fld"><label for="fName">Your name</label><input type="text" id="fName" name="name" autocomplete="name"></div>
+        <div class="fld"><label for="fEmail">Your email</label><input type="email" id="fEmail" name="email" autocomplete="email" inputmode="email"></div>
+      </div>
+      <div class="two-f">
+        <div class="fld"><label for="fPhone" id="fPhoneLbl">Phone or WhatsApp (optional)</label><input type="tel" id="fPhone" name="phone" autocomplete="tel" inputmode="tel"></div>
+        <div class="fld"><label for="fSite">Website address (optional)</label><input type="text" id="fSite" name="website" inputmode="url" autocapitalize="none" autocomplete="url" placeholder="yourwebsite.com"></div>
+      </div>
+      <fieldset class="fld"><legend>How should I reply?</legend>
+        <div class="opts">
+          <label class="opt"><input type="radio" name="pref" value="Email" checked><span>Email me</span></label>
+          <label class="opt"><input type="radio" name="pref" value="Phone call"><span>Call me back</span></label>
+        </div>
+      </fieldset>
+      <div class="fld" id="callTimeWrap" hidden><label for="fTime">Best time to call</label>
+        <select id="fTime" name="calltime"><option>Morning</option><option>Afternoon</option><option>Evening</option><option>Any time</option></select>
+      </div>
+      <div class="fld"><label for="fService">What do you need?</label>
+        <select id="fService" name="service">
+          <option>Website SEO audit</option>
+          <option>Local SEO city pages</option>
+          <option>AEO and FAQ schema</option>
+          <option>Keyword research and content</option>
+          <option>Ongoing website management</option>
+          <option>Social profile optimization</option>
+          <option>Not sure yet</option>
+        </select>
+      </div>
+      <div class="fld"><label for="fMsg">Message</label><textarea id="fMsg" name="message" placeholder="What does your site do, and what result do you want?"></textarea></div>
+      <div class="hp" aria-hidden="true"><label>Company<input type="text" id="fHp" name="company" tabindex="-1" autocomplete="off"></label></div>
+      <div class="status" id="fStatus" role="status" aria-live="polite"></div>
+      <div class="acts2"><button class="btn primary" id="fSend" type="submit">Send message</button><button class="btn" id="fCall" type="button">Call Jasmine</button><span class="callnum" id="callNum" aria-live="polite"></span></div>
+      <p class="hint">Prefer to talk? Choose "Call me back" and I will phone you, or press Call Jasmine to dial. My number is shown only when you press the button. Your details are used only to reply to this enquiry.</p>
+    </form>
+  </div>
+</section>
+
 <section id="contact">
   <div class="wrap">
     <div class="contact-card glass rv">
@@ -629,18 +919,39 @@ footer{padding-block:28px 40px;color:var(--muted);font-size:.85rem}
         <p>Open to SEO, AEO and GEO roles in Chennai and remote.</p>
         <div class="lines">
           <span id="mail">jasminekaryatechnologies@gmail.com</span>
-          <span>+91 9344658208</span>
           <a href="https://www.linkedin.com/in/jasmine-i-a7201722b" target="_blank" rel="noopener">LinkedIn profile</a>
         </div>
-        <div class="cta" style="margin-top:4px"><button class="btn" id="copy" type="button" data-mag>Copy email</button></div>
+        <div class="cta" style="margin-top:4px"><a class="btn primary" href="#hire" data-mag>Work with me</a><button class="btn" id="copy" type="button" data-mag>Copy email</button></div>
       </div>
     </div>
   </div>
 </section>
 
-<footer><div class="wrap">Jasmine · 170, Poonamalle Road, Avadi, Chennai</div></footer>
+<footer><div class="wrap">Jasmine · Chennai</div></footer>
 
-<button class="totop" id="totop" type="button" aria-label="Scroll to top"><span><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg></span></button>
+<div class="fabs">
+  <button class="totop" id="totop" type="button" aria-label="Scroll to top"><span><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg></span></button>
+  <button class="tobottom" id="tobottom" type="button" aria-label="Scroll to bottom"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12l7 7 7-7"/></svg></button>
+</div>
+
+<div class="chat-tip" id="chatTip" hidden>Questions? Ask my assistant</div>
+<button class="chat-launch" id="chatBtn" type="button" aria-expanded="false" aria-controls="chatPanel" aria-label="Open chat assistant">
+  <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20.5l1.4-4.7A8 8 0 1 1 21 12z"/></svg>
+</button>
+<div class="chat" id="chatPanel" role="dialog" aria-label="Chat assistant" hidden>
+  <div class="chat-head">
+    <div class="chat-av" aria-hidden="true">J</div>
+    <div><b>Jasmine's assistant</b><small>Automated replies, instant answers</small></div>
+    <button class="chat-x" id="chatX" type="button" aria-label="Close chat">×</button>
+  </div>
+  <div class="chat-log" id="chatLog" aria-live="polite"></div>
+  <div class="chat-chips" id="chatChips"></div>
+  <form class="chat-form" id="chatForm" autocomplete="off">
+    <input id="chatIn" type="text" placeholder="Ask about services or how to start" aria-label="Your message" enterkeyhint="send">
+    <button type="submit" aria-label="Send message">➤</button>
+  </form>
+  <div class="chat-foot"><button type="button" id="chatMail">Email this chat to Jasmine</button></div>
+</div>
 
 <script>
 (function(){
@@ -648,16 +959,24 @@ footer{padding-block:28px 40px;color:var(--muted);font-size:.85rem}
   var fine=window.matchMedia('(pointer: fine)').matches;
   var root=document.documentElement;
 
-  /* scroll progress, scroll to top */
-  var sbar=document.getElementById('sbar'),top=document.getElementById('totop');
-  function onScroll(){
-    var h=root.scrollHeight-window.innerHeight;
-    var p=h>0?Math.min(1,Math.max(0,window.scrollY/h)):0;
-    root.style.setProperty('--sp',p.toFixed(4));
-    top.classList.toggle('show',window.scrollY>480);
+  /* scroll progress, scroll to top / bottom (rAF throttled, no page-wide style writes) */
+  var sbar=document.getElementById('sbar'),top=document.getElementById('totop'),bot=document.getElementById('tobottom');
+  var ticking=false;
+  function maxY(){return Math.max(0,root.scrollHeight-window.innerHeight)}
+  function update(){
+    ticking=false;
+    var h=maxY(),y=window.pageYOffset||0;
+    var p=h>0?Math.min(1,Math.max(0,y/h)):0;
+    var v=p.toFixed(4);
+    sbar.style.setProperty('--sp',v);top.style.setProperty('--sp',v);
+    top.classList.toggle('show',y>400);
+    bot.classList.toggle('show',h>400&&y<h-400);
   }
-  window.addEventListener('scroll',onScroll,{passive:true});window.addEventListener('resize',onScroll);onScroll();
-  top.addEventListener('click',function(){window.scrollTo({top:0,behavior:reduce?'auto':'smooth'})});
+  function onScroll(){if(!ticking){ticking=true;requestAnimationFrame(update)}}
+  window.addEventListener('scroll',onScroll,{passive:true});window.addEventListener('resize',onScroll);update();
+  var sb=reduce?'auto':'smooth';
+  top.addEventListener('click',function(){window.scrollTo({top:0,behavior:sb})});
+  bot.addEventListener('click',function(){window.scrollTo({top:maxY(),behavior:sb})});
 
   /* nav scrollspy */
   var links=[].slice.call(document.querySelectorAll('#navlinks a'));
@@ -668,7 +987,7 @@ footer{padding-block:28px 40px;color:var(--muted);font-size:.85rem}
         if(e.isIntersecting){
           links.forEach(function(a){a.classList.remove('on')});
           var a=map[e.target.id];if(a){a.classList.add('on');
-            try{a.scrollIntoView({block:'nearest',inline:'center'})}catch(x){}}
+            var nl=document.getElementById('navlinks');nl.scrollLeft=a.offsetLeft-(nl.clientWidth-a.offsetWidth)/2}
         }
       });
     },{rootMargin:'-40% 0px -55% 0px'});
@@ -698,34 +1017,60 @@ footer{padding-block:28px 40px;color:var(--muted);font-size:.85rem}
       });
       b.addEventListener('pointerleave',function(){b.style.transform=''});
     });
-    /* orb parallax */
-    var orbs=[].slice.call(document.querySelectorAll('.orb'));
-    window.addEventListener('pointermove',function(ev){
-      var nx=ev.clientX/window.innerWidth-.5,ny=ev.clientY/window.innerHeight-.5;
-      orbs.forEach(function(o,i){var k=(i+1)*14;o.style.marginLeft=(nx*k).toFixed(1)+'px';o.style.marginTop=(ny*k).toFixed(1)+'px'});
-    },{passive:true});
   }
 
   /* rotating hero words */
   var rot=document.getElementById('rot');
   if(rot&&!reduce){
-    var words=['SEO','AEO','GEO','Technical SEO','Local SEO'],wi=0,ci=words[0].length,del=true;
+    var words=['International SEO','SEO','AEO','GEO','Technical SEO','Schema Markup','Keyword Strategy'],wi=0,ci=words[0].length,del=true;
     (function tick(){
       var w=words[wi];
       if(del){ci--;if(ci<=0){del=false;wi=(wi+1)%words.length;ci=0}}
       else{ci++;if(ci>=words[wi].length){del=true;rot.textContent=words[wi];setTimeout(tick,1700);return}}
-      rot.textContent=words[wi].slice(0,ci)||'​';
+      rot.textContent=words[wi].slice(0,ci)||'\u200b';
       setTimeout(tick,del?45:85);
     })();
-  }else if(rot){rot.textContent='SEO, AEO and GEO.'}
+  }else if(rot){rot.textContent='SEO, AEO, GEO and International SEO.'}
+
+  /* reveal on scroll (staggered, one-shot, transform/opacity only) */
+  var rvs=[].slice.call(document.querySelectorAll('.rv'));
+  if('IntersectionObserver' in window&&!reduce){
+    rvs.forEach(function(el){
+      if(el.classList.contains('extra')){el.classList.add('in');return}
+      var sib=[].filter.call(el.parentElement.children,function(c){return c.classList.contains('rv')});
+      el.style.setProperty('--d',Math.min(sib.indexOf(el),6)*80+'ms');
+    });
+    var ro=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');ro.unobserve(e.target)}})},{rootMargin:'0px 0px -6% 0px',threshold:.06});
+    rvs.forEach(function(el){if(!el.classList.contains('in'))ro.observe(el)});
+  }else{rvs.forEach(function(el){el.classList.add('in')})}
+
+  /* cursor glow */
+  var cur=document.querySelector('.cursor');
+  if(cur&&fine&&!reduce){
+    var cx=0,cy=0,cq=false;
+    window.addEventListener('pointermove',function(ev){
+      cx=ev.clientX;cy=ev.clientY;cur.style.opacity=1;
+      if(!cq){cq=true;requestAnimationFrame(function(){cq=false;cur.style.transform='translate3d('+cx+'px,'+cy+'px,0)'})}
+    },{passive:true});
+  }
+
+  /* hero search: type the query, then climb to rank #1 */
+  var qEl=document.getElementById('q'),rk=document.getElementById('rank');
+  if(!reduce){
+    if(qEl){var qt=qEl.textContent,qi=0;qEl.textContent='\u200b';setTimeout(function ty(){qi++;qEl.textContent=qt.slice(0,qi);if(qi<qt.length)setTimeout(ty,38)},700)}
+    if(rk){
+      var seq=[9,7,6,4,3,2,1],si=0;rk.textContent='#'+seq[0];
+      setTimeout(function up(){si++;rk.textContent='#'+seq[si];if(si<seq.length-1)setTimeout(up,330);else rk.classList.add('top')},2600);
+    }
+  }
 
   /* faq timeline */
   var steps=[].slice.call(document.querySelectorAll('.step'));
   var data=[
-    ['AEO procedures analysis','Studying the answer engine optimization steps to apply across the site\'s pages, so each page opens with a direct answer and carries structured data. Started 16 Sep 2026 and still in progress.'],
-    ['FAQ section questions','Wrote the FAQ question set for the site\'s pages, built from the questions customers ask. Completed 22 Sep 2026.'],
-    ['FAQ schema questions insertion','Inserted FAQ schema markup for those questions into the pages, so search engines can lift the answers. Completed 24 Sep 2026.'],
-    ['FAQ schema server update','Pushed the FAQ schema update to the live server. Started 25 Sep 2026 and completed.']
+    ['Organization schema','Describes the company with its name, logo, website and official social profile links, so search engines connect the brand to one clear entity.'],
+    ['Product schema','Describes the KDAPT platform with its name, description, brand and URL, so the product is understood as its own entity in search and AI answers.'],
+    ['Person schema','Describes the people behind the content with name, role and profile links, which supports authorship and entity understanding.'],
+    ['FAQ schema','Marks up the question and answer sets on pages, written from real customer questions, so search engines can lift a direct answer. Tested in the Rich Results Test and tracked in Search Console.']
   ];
   var sdt=document.getElementById('sdt'),sdp=document.getElementById('sdp'),sd=document.getElementById('sd');
   function pick(i){
@@ -776,4 +1121,194 @@ footer{padding-block:28px 40px;color:var(--muted);font-size:.85rem}
 })();
 </script>
 
-</body></html>
+<script>
+(function(){
+  var MAIL='jasminekaryatechnologies@gmail.com';
+  var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var fine=window.matchMedia('(pointer: fine)').matches;
+  function $(id){return document.getElementById(id)}
+  function go(id){var el=$(id);if(el)el.scrollIntoView({behavior:reduce?'auto':'smooth',block:'start'})}
+  function copyText(tx,done,fail){
+    try{navigator.clipboard.writeText(tx).then(done,fail)}catch(e){fail()}
+  }
+
+  /* ---------- free SEO checker ---------- */
+  var CK=[
+    ['HTTPS','The site loads on https with no browser warning.','Move the site to HTTPS and redirect every old URL to the secure version.'],
+    ['XML sitemap','A sitemap is submitted in Google Search Console.','Create an XML sitemap and submit it in Search Console.'],
+    ['Titles and meta descriptions','Key pages each have their own title and description.','Write a unique title tag and meta description for every key page.'],
+    ['Page speed','Key pages load quickly on a phone.','Run PageSpeed Insights and fix the heaviest images and scripts first.'],
+    ['Mobile friendly','Pages look right and are easy to tap on a phone.','Check each key page on a phone and fix layout and tap targets.'],
+    ['Structured data','FAQ, Organization or Product schema is added.','Add FAQ, Organization and Product schema where it fits.'],
+    ['Tracking','Google Analytics and Tag Manager are installed.','Install Google Analytics and Tag Manager so results can be measured.'],
+    ['Direct answers','Pages open with a short answer and include an FAQ.','Open key pages with a short, direct answer and add an FAQ section.']
+  ];
+  var list=$('ckList'),ring=$('ring'),ringN=$('ringN'),ckTitle=$('ckTitle'),ckMsg=$('ckMsg'),ckTips=$('ckTips');
+  var ckNote='';
+  CK.forEach(function(c){
+    var l=document.createElement('label');l.className='ck';
+    l.innerHTML='<input type="checkbox"><span class="box" aria-hidden="true">✓</span><span class="tx"><b></b><small></small></span>';
+    l.querySelector('b').textContent=c[0];l.querySelector('small').textContent=c[1];
+    list.appendChild(l);
+  });
+  function ckUpdate(){
+    var boxes=[].slice.call(list.querySelectorAll('input')),n=0,open=[],tips=[];
+    boxes.forEach(function(b,i){if(b.checked)n++;else{open.push(CK[i][0]);tips.push(CK[i][2])}});
+    var pct=Math.round(n/CK.length*100);
+    ring.style.setProperty('--p',pct);ringN.textContent=pct;
+    if(n===0){ckTitle.textContent='Tick what applies';ckMsg.textContent='Your score and first fixes appear here.';ckNote=''}
+    else if(pct<40){ckTitle.textContent='Needs attention';ckMsg.textContent='Several basics are missing. Fixing these first usually gives the biggest gain.'}
+    else if(pct<80){ckTitle.textContent='Good start';ckMsg.textContent='The foundation is there. A few gaps are holding the site back.'}
+    else{ckTitle.textContent='Strong foundation';ckMsg.textContent='Most basics are covered. The next gains come from content and answer-focused pages.'}
+    if(n>0){ckNote='Self-check score: '+pct+'/100. Still open: '+(open.length?open.join(', '):'none')+'.'}
+    ckTips.innerHTML='';
+    if(n>0){
+      (tips.length?tips.slice(0,3):['Nothing urgent. Next, track rankings and grow content around real customer questions.']).forEach(function(t){
+        var li=document.createElement('li');li.textContent=t;ckTips.appendChild(li);
+      });
+    }
+    sumUpdate();
+  }
+  list.addEventListener('change',ckUpdate);
+
+  /* ---------- enquiry form: email + Excel/Google Sheet ---------- */
+  /* Paste your Google Apps Script web app URL here (see google-apps-script.gs). It saves to a sheet and emails you. */
+  var FORM_URL='PASTE_YOUR_APPS_SCRIPT_URL_HERE';
+  /* Optional, easiest email sending: free access key from web3forms.com (enter your email, the key arrives in your inbox). */
+  var W3_KEY='2d8f825f-9641-47a8-95e5-33358b9cfb8a';
+  function on(v){return !!v&&v.indexOf('PASTE_')!==0}
+  var lead=$('leadForm'),fName=$('fName'),fEmail=$('fEmail'),fPhone=$('fPhone'),fSite=$('fSite'),fService=$('fService'),fMsg=$('fMsg'),fHp=$('fHp'),fStatus=$('fStatus'),fSend=$('fSend'),fTime=$('fTime'),wrapT=$('callTimeWrap'),phLbl=$('fPhoneLbl');
+  /* Your number, split so it is not shown on the page or written out in one piece. Replace the X groups. */
+  var CALL_PARTS=['+91','XXXXX','XXXXX'];
+  function pref(){var r=document.querySelector('input[name=pref]:checked');return r?r.value:'Email'}
+  function togglePref(){var c=pref()==='Phone call';wrapT.hidden=!c;phLbl.textContent=c?'Your phone number (needed for a call)':'Phone or WhatsApp (optional)'}
+  function setPref(v){[].forEach.call(document.querySelectorAll('input[name=pref]'),function(r){r.checked=(r.value===v)});togglePref()}
+  [].forEach.call(document.querySelectorAll('input[name=pref]'),function(r){r.addEventListener('change',togglePref)});
+  $('fCall').addEventListener('click',function(){
+    var n=CALL_PARTS.join(' ');
+    if(/X/.test(n)){say('Calling is not set up yet. Please send a message or email instead.','bad');return}
+    $('callNum').textContent=n;
+    window.location.href='tel:'+n.replace(/\s+/g,'');
+  });
+  function sumUpdate(){}
+  function say(t,c){fStatus.textContent=t;fStatus.className='status'+(c?' '+c:'')}
+  lead.addEventListener('submit',function(e){
+    e.preventDefault();
+    var name=fName.value.trim(),email=fEmail.value.trim(),msg=fMsg.value.trim();
+    if(!name){say('Add your name so Jasmine knows who to reply to.','bad');fName.focus();return}
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){say('Enter a valid email address.','bad');fEmail.focus();return}
+    if(!msg){say('Add a short message about your project.','bad');fMsg.focus();return}
+    if(pref()==='Phone call'&&fPhone.value.replace(/\D/g,'').length<7){say('Add your phone number so Jasmine can call you back.','bad');fPhone.focus();return}
+    if(fHp.value){say('Thanks, your message was sent.','ok');return}
+    var data={name:name,email:email,phone:fPhone.value.trim(),website:fSite.value.trim(),service:fService.value,reply:pref(),calltime:pref()==='Phone call'?fTime.value:'',message:msg,page:location.href};
+    var jobs=[];
+    if(on(W3_KEY)){
+      jobs.push(fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify({
+        access_key:W3_KEY,subject:'New website enquiry: '+data.service+' from '+name,from_name:'Portfolio website',
+        name:name,email:email,phone:data.phone,website:data.website,service:data.service,reply_preference:data.reply,best_time_to_call:data.calltime,message:msg,page:data.page,botcheck:''
+      })}).then(function(r){return r.json()}).then(function(j){if(!j.success)throw new Error(j.message||'failed')}));
+    }
+    if(on(FORM_URL)){
+      jobs.push(fetch(FORM_URL,{method:'POST',mode:'no-cors',body:new URLSearchParams(data)}));
+    }
+    if(!jobs.length){say('The form is not connected yet. Please email '+MAIL+' for now.','bad');return}
+    fSend.disabled=true;fSend.textContent='Sending…';say('');
+    Promise.all(jobs.map(function(j){return j.then(function(){return true},function(){return false})})).then(function(r){
+      if(r.some(Boolean)){say('Thank you. Your message was sent and Jasmine will reply soon.','ok');lead.reset();ckNote='';togglePref()}
+      else{say('The message could not be sent. Please email '+MAIL+' directly.','bad')}
+      fSend.disabled=false;fSend.textContent='Send message';
+    });
+  });
+  $('ckCta').addEventListener('click',function(){
+    fService.value='Website SEO audit';
+    if(ckNote&&!fMsg.value.trim())fMsg.value=ckNote;
+    go('hire');
+  });
+  ckUpdate();
+
+  /* ---------- chat assistant ---------- */
+  var btn=$('chatBtn'),panel=$('chatPanel'),log=$('chatLog'),chips=$('chatChips'),form=$('chatForm'),inp=$('chatIn'),tip=$('chatTip');
+  var hist=[],started=false,busy=false;
+  var ACT={
+    call:['Request a call back',function(){closeSmall();setPref('Phone call');go('hire')}],
+    brief:['Open the form',function(){closeSmall();go('hire')}],
+    check:['Free SEO check',function(){closeSmall();go('checker')}],
+    work:['See projects',function(){closeSmall();go('work')}],
+    sites:['See websites',function(){closeSmall();go('websites')}],
+    email:['Email Jasmine',function(){window.location.href='mailto:'+MAIL}],
+    copy:['Copy email',function(){var b=this;copyText(MAIL,function(){b.textContent='Copied'},function(){b.textContent=MAIL})}]
+  };
+  var KB=[
+    {k:['hello','hi ','hey','good morning','good evening','start'],a:'Hello. I answer common questions about Jasmine\'s services and how to start a project. What would you like to know?',act:['brief','check']},
+    {k:['service','offer','what do you do','help with','do you do','work on'],a:'Jasmine offers website SEO audits, local SEO city pages, AEO and FAQ schema, keyword research and content, ongoing website management, and social profile optimization. Which one fits your project?',act:['brief','check']},
+    {k:['audit','health','page speed','speed','technical','index','sitemap','tag manager','search console'],a:'A website audit covers manual testing, page speed analysis, URL review, indexing checks, sitemap updates and Google Tag Manager tracking. You get a clear list of what to fix first.',act:['check','brief']},
+    {k:['aeo','geo','schema','faq','snippet','ai search','chatgpt','answer engine','generative'],a:'AEO means writing FAQ sets from real customer questions, adding FAQ schema, opening sections with direct answers and aiming for featured snippets. GEO adds clear naming of products and places so AI tools can cite the page. Schema work so far includes Organization, Product, Person and FAQ markup.',act:['work','brief']},
+    {k:['local','city','cities','location page','austin','boston','denver','philadelphia','california'],a:'Local SEO work includes Managed IT Services and Power Platform city pages for Austin, Boston, Denver, Philadelphia and California, written around local search terms and converted to HTML.',act:['work','brief']},
+    {k:['keyword','content','blog','article','case study','copy','write'],a:'Keyword work covers research and positioning for pages like Quality Assurance, Business Intelligence and Digital Transformation, plus negative keyword cleanup for Google Ads. Content includes blogs, articles and case studies.',act:['work','brief']},
+    {k:['manage','maintenance','monthly','retainer','ongoing','support'],a:'Ongoing management means monthly SEO work on the site: meta data, sitemaps, tracking, content updates and Search Console checks. Mention monthly support in the form.',act:['brief']},
+    {k:['social','linkedin','instagram','facebook','profile'],a:'Social work includes SEO-friendly profile names, bios and links, LinkedIn post content and categorization, competitor analysis and a content calendar.',act:['sites','brief']},
+    {k:['price','pricing','cost','rate','budget','quote','charge','fee','how much'],a:'Pricing depends on the size of the site and the scope, so there is no fixed rate card here. Describe your project in the form and Jasmine can reply with next steps and a quote.',act:['brief','email']},
+    {k:['time','how long','deadline','turnaround','when','duration'],a:'Timing depends on scope. An audit with a fix list is a smaller job than monthly management. Mention your timeline in the form and Jasmine will confirm what is realistic.',act:['brief']},
+    {k:['experience','background','who','about','karya','acte','qualification','certif'],a:'Jasmine is a Digital Strategist (SEO and GEO) at Karya Technologies in Chennai, and was an SEO Executive at ACTE Technologies before that. She manages karyatech.com and kdapt.com.',act:['sites','work']},
+    {k:['tool','semrush','analytics','canva','wordpress','excel'],a:'Tools include Google Search Console, Google Analytics, Google Tag Manager, SEMrush, WordPress, HTML, Canva, Microsoft Excel and Meta Business Suite.',act:['work']},
+    {k:['remote','chennai','where','based','india','timezone'],a:'Jasmine is based in Chennai and is open to remote work.',act:['brief','email']},
+    {k:['call','phone','whatsapp','number','speak','ring','callback'],a:'Jasmine does not list her number publicly. In the Work with me form, choose Call me back and add your number, and she will phone you. You can also press Call Jasmine there to dial her directly.',act:['call','brief']},
+    {k:['contact','email','reach','hire','book','talk','message','linkedin'],a:'You can email '+MAIL+', message Jasmine on LinkedIn, or use the form in the Work with me section.',act:['brief','email','copy']},
+    {k:['thank','thanks','great','ok','cool'],a:'You are welcome. If you are ready, the form takes about a minute.',act:['brief']}
+  ];
+  var FALL={a:'I do not have a ready answer for that one. Try a topic below, or send Jasmine a message and she can answer directly.',act:['brief','email']};
+  var QUICK=['What services do you offer?','Free SEO check','Show past work','How do I start a project?','Can I get a call?','Contact details'];
+  var QMAP={'free seo check':{a:'The quick health check scores a site out of 100 and lists the first fixes. It runs in your browser and takes a minute.',act:['check']},'show past work':{a:'Projects include audits, schema updates, local SEO pages, content and social profile work. Two websites are managed: karyatech.com and kdapt.com.',act:['work','sites']},'how do i start a project?':{a:'Open the Work with me form, choose a service, add a short message and send it. Jasmine replies by email.',act:['brief']}};
+  function closeSmall(){if(window.innerWidth<700)setOpen(false)}
+  function addMsg(who,text,acts){
+    var d=document.createElement('div');d.className='msg '+who;
+    var p=document.createElement('div');p.textContent=text;d.appendChild(p);
+    if(acts&&acts.length){
+      var w=document.createElement('div');w.className='acts';
+      acts.forEach(function(k){var a=ACT[k];if(!a)return;var b=document.createElement('button');b.type='button';b.textContent=a[0];b.addEventListener('click',function(){a[1].call(b)});w.appendChild(b)});
+      d.appendChild(w);
+    }
+    log.appendChild(d);log.scrollTop=log.scrollHeight;
+    hist.push((who==='me'?'Visitor: ':'Assistant: ')+text);
+    return d;
+  }
+  function reply(q){
+    var t=' '+q.toLowerCase()+' ',key=q.toLowerCase().replace(/\s+/g,' ').trim(),best=null,bs=0;
+    if(QMAP[key])best=QMAP[key];
+    else KB.forEach(function(e){var s=0;e.k.forEach(function(w){if(t.indexOf(w)>-1)s++});if(s>bs){bs=s;best=e}});
+    return best||FALL;
+  }
+  function ask(q){
+    q=q.trim();if(!q||busy)return;
+    addMsg('me',q);busy=true;
+    var ty=document.createElement('div');ty.className='msg bot typing';ty.innerHTML='<i></i><i></i><i></i>';log.appendChild(ty);log.scrollTop=log.scrollHeight;
+    var r=reply(q);
+    setTimeout(function(){ty.remove();addMsg('bot',r.a,r.act);busy=false},reduce?0:550);
+  }
+  function setOpen(o){
+    panel.hidden=!o;btn.setAttribute('aria-expanded',o);
+    btn.setAttribute('aria-label',o?'Close chat assistant':'Open chat assistant');
+    tip.hidden=true;
+    if(o&&!started){
+      started=true;
+      addMsg('bot','Hi, I am Jasmine\'s automated assistant, not Jasmine herself. I can answer questions about her services and help you start a project. What would you like to know?',['brief','check']);
+      QUICK.forEach(function(q){var b=document.createElement('button');b.type='button';b.textContent=q;b.addEventListener('click',function(){ask(q)});chips.appendChild(b)});
+    }
+    if(o&&fine)inp.focus();
+    if(!o)btn.focus();
+  }
+  btn.addEventListener('click',function(){setOpen(panel.hidden)});
+  $('chatX').addEventListener('click',function(){setOpen(false)});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!panel.hidden)setOpen(false)});
+  form.addEventListener('submit',function(e){e.preventDefault();var v=inp.value;inp.value='';ask(v)});
+  $('chatMail').addEventListener('click',function(){
+    var body='Hi Jasmine,\n\nI chatted with your website assistant:\n\n'+hist.join('\n');
+    if(body.length>1800)body=body.slice(0,1800)+'...';
+    window.location.href='mailto:'+MAIL+'?subject='+encodeURIComponent('Question from your portfolio website')+'&body='+encodeURIComponent(body);
+  });
+  setTimeout(function(){if(panel.hidden&&!started){tip.hidden=false;setTimeout(function(){tip.hidden=true},8000)}},3500);
+})();
+</script>
+
+</body>
+</html>
